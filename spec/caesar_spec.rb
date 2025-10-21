@@ -1,4 +1,4 @@
-require_relative "../lib/caesar.rb"
+require_relative "../lib/caesar"
 
 describe "Caesar cipher" do
   describe "#caesar_shift" do
